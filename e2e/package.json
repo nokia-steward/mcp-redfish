@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "@modelcontextprotocol/inspector": "2.18.0"
+    "@modelcontextprotocol/inspector": "2.19.0"
   }
 }
