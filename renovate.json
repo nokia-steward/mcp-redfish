@@ -7,10 +7,12 @@
   "minimumReleaseAge": "7 days",
   "minimumReleaseAgeBehaviour": "timestamp-required",
   "internalChecksFilter": "strict",
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "Dependency Update Dashboard",
-  "dependencyDashboardHeader": "Tracks GitHub Actions and container image updates. Pending age checks are intentional; no updates are auto-merged.",
-  "dependencyDashboardFooter": "Dex uses GHCR, which does not expose a release timestamp Renovate can verify. See the Dependency updates available issue for upstream Dex releases; image digest age still requires manual review.",
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "Dependency Update Dashboard",
+    "header": "Tracks GitHub Actions and container image updates. Pending age checks are intentional; no updates are auto-merged.",
+    "footer": "Dex uses GHCR, which does not expose a release timestamp Renovate can verify. See the Dependency updates available issue for upstream Dex releases; image digest age still requires manual review."
+  },
   "ignoreUnstable": true,
   "automerge": false,
   "rebaseWhen": "behind-base-branch",
