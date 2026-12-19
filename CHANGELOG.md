@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+## [0.5.8] - 2026-12-19
+
+### Changed
+
+- Dependencies are updated within their existing ranges. Direct updates include FastMCP 4.2.8 and httpx2 2.18.1. Developer and test tools include Ruff 0.17.7, pytest-xdist 3.9.0, and hypothesis 6.173.0. Transitive updates include cyclopts 5.7.4, filelock 4.5.0, cachetools 8.0.5, cryptography 51.0.1, pydantic 2.14.4, and uvicorn 0.56.0. authlib is no longer resolved. MCP Inspector moves to 2.19.0; its npm graph updates es-toolkit to 1.54.0, hono to 4.13.24, and the MCP client and server packages to 2.5.0.
+- Renovate dependency dashboard settings use the nested object format.
+- GitHub Actions references are pinned to commit SHAs. Version bumps include actions/setup-node 7.2.0 and CodeQL 3.39.6.
+
 ## [0.5.7] - 2026-11-24
 
 ### Changed
